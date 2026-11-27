@@ -1,0 +1,109 @@
+220|Денатурированный спирт|Этиловый спирт с добавлением одного или нескольких денатурантов.|Ethyl alcohol with one or more denaturants added.
+221|Этиловый спирт|Неденатурированный этиловый спирт.|Undenatured ethyl alcohol.
+222|Ниацинамид (витамин B3)|Амид никотиновой кислоты — одна из форм витамина B3.|Niacinamide (vitamin B3) — the amide of nicotinic acid, a form of vitamin B3.
+223|Аскорбиновая кислота (витамин C)|Чистая форма витамина C (L-аскорбиновая кислота).|Ascorbic acid (vitamin C) — the pure form of vitamin C (L-ascorbic acid).
+224|Аскорбилфосфат натрия|Натриевая соль L-аскорбиновой кислоты 2-фосфата (стабильное производное витамина C).|The sodium salt of L-ascorbic acid 2-phosphate (a stable vitamin C derivative).
+225|Аскорбилфосфат магния|Магниевая соль аскорбилмонофосфата (стабильное производное витамина C).|The magnesium salt of ascorbyl monophosphate (a stable vitamin C derivative).
+226|Аскорбилглюкозид|Соединение аскорбиновой кислоты с глюкозой (стабильное производное витамина C).|A compound of ascorbic acid with glucose (a stable vitamin C derivative).
+227|3-O-этиласкорбиновая кислота|Этиловый эфир аскорбиновой кислоты (производное витамина C).|The ethyl ether of ascorbic acid (a vitamin C derivative).
+228|Тетрагексилдециласкорбат|Жирорастворимый эфир аскорбиновой кислоты (производное витамина C).|A fat-soluble ester of ascorbic acid (a vitamin C derivative).
+229|Ретинол (витамин A)|Спиртовая форма витамина A.|Retinol (vitamin A) — the alcohol form of vitamin A.
+230|Ретинилпальмитат|Эфир ретинола и пальмитиновой кислоты.|An ester of retinol and palmitic acid.
+231|Ретиналь (ретинальдегид)|Альдегидная форма витамина A.|Retinal (retinaldehyde) — the aldehyde form of vitamin A.
+232|Гидроксипинаколон ретиноат|Эфир ретиноевой кислоты (синтетический ретиноид).|An ester of retinoic acid (a synthetic retinoid).
+233|Бакучиол|Меротерпеновый фенол, получаемый из семян растения Psoralea corylifolia.|A meroterpene phenol obtained from the seeds of the plant Psoralea corylifolia.
+234|Биотин (витамин B7/H)|Водорастворимый витамин группы B.|Biotin (vitamin B7/H) — a water-soluble B-group vitamin.
+235|Азелаиновая кислота|Насыщенная дикарбоновая кислота с девятью атомами углерода; встречается в злаках и грибе Malassezia.|Azelaic acid — a saturated dicarboxylic acid with nine carbon atoms; found in cereals and the fungus Malassezia.
+236|Азелоилдиглицинат калия|Водорастворимое производное азелаиновой кислоты с глицином.|A water-soluble derivative of azelaic acid with glycine.
+237|Гликолевая кислота (AHA)|Самая маленькая альфа-гидроксикислота; встречается в сахарном тростнике.|Glycolic acid (AHA) — the smallest alpha-hydroxy acid; found in sugar cane.
+238|Молочная кислота (AHA)|Альфа-гидроксикислота; образуется в молочных продуктах и при ферментации.|Lactic acid (AHA) — an alpha-hydroxy acid; formed in dairy products and during fermentation.
+239|Миндальная кислота (AHA)|Ароматическая альфа-гидроксикислота; получена из горького миндаля.|Mandelic acid (AHA) — an aromatic alpha-hydroxy acid; obtained from bitter almonds.
+240|Яблочная кислота|Альфа-гидроксидикарбоновая кислота; встречается в яблоках и других фруктах.|Malic acid — an alpha-hydroxy dicarboxylic acid; found in apples and other fruit.
+241|Салициловая кислота (BHA)|Ароматическая бета-гидроксикислота.|Salicylic acid (BHA) — an aromatic beta-hydroxy acid.
+242|Бетаин салицилат|Продукт реакции бетаина и салициловой кислоты.|The reaction product of betaine and salicylic acid.
+243|Каприлоил салициловая кислота (LHA)|Жирорастворимое производное салициловой кислоты с каприльной группой.|Capryloyl salicylic acid (LHA) — a fat-soluble derivative of salicylic acid with a capryl group.
+244|Экстракт коры белой ивы|Экстракт коры белой ивы (Salix alba).|An extract of white willow bark (Salix alba).
+245|Глюконолактон (PHA)|D-глюконо-1,5-лактон — полигидроксикислота.|Gluconolactone (PHA) — D-glucono-1,5-lactone, a polyhydroxy acid.
+246|Лактобионовая кислота (PHA)|Бионовая кислота, состоящая из глюконовой кислоты и галактозы.|Lactobionic acid (PHA) — a bionic acid made of gluconic acid and galactose.
+247|Папаин|Фермент, расщепляющий белки, получаемый из папайи.|Papain — a protein-digesting enzyme obtained from papaya.
+248|Альфа-арбутин|Альфа-форма гликозида гидрохинона.|Alpha-arbutin — the alpha form of the glycoside of hydroquinone.
+249|Арбутин (бета-арбутин)|Бета-форма гликозида гидрохинона; встречается в таких растениях, как толокнянка.|Arbutin (beta-arbutin) — the beta form of the glycoside of hydroquinone; found in plants such as bearberry.
+250|Койевая кислота|Гетероциклическое соединение, вырабатываемое некоторыми грибами (Aspergillus).|Kojic acid — a heterocyclic compound produced by some fungi (Aspergillus).
+251|Транексамовая кислота|Синтетическое производное аминокислоты лизина.|Tranexamic acid — a synthetic derivative of the amino acid lysine.
+252|Экстракт корня солодки|Экстракт корня солодки (Glycyrrhiza glabra); растёт и в Узбекистане.|Licorice root extract (Glycyrrhiza glabra); also grows in Uzbekistan.
+253|Глицирризинат дикалия|Дикалиевая соль глицирризиновой кислоты из корня солодки.|The dipotassium salt of glycyrrhizic acid from licorice root.
+254|Гексилрезорцин|Производное резорцина с гексильной группой.|A derivative of resorcinol with a hexyl group.
+255|Фенилэтилрезорцин|Производное резорцина с фенилэтильной группой.|A derivative of resorcinol with a phenylethyl group.
+256|Изобутиламидо тиазолилрезорцин (тиамидол)|Синтетическое соединение на основе резорцина.|A synthetic compound based on resorcinol.
+257|Пальмитоил трипептид-1|Продукт реакции пальмитиновой кислоты и трипептида-1 (синтетический пептид).|The reaction product of palmitic acid and tripeptide-1 (a synthetic peptide).
+258|Пальмитоил тетрапептид-7|Продукт реакции пальмитиновой кислоты и тетрапептида-7.|The reaction product of palmitic acid and tetrapeptide-7.
+259|Пальмитоил пентапептид-4|Продукт реакции пальмитиновой кислоты и пентапептида-4.|The reaction product of palmitic acid and pentapeptide-4.
+260|Ацетил гексапептид-8|Синтетический пептид из остатков аргинина, метионина и ацетилированной глутаминовой кислоты.|A synthetic peptide made of residues of arginine, methionine and acetylated glutamic acid.
+261|Медь трипептид-1|Комплекс трипептида-1 с медью.|A complex of tripeptide-1 with copper.
+262|Пальмитоил трипептид-5|Продукт реакции пальмитиновой кислоты и трипептида-5.|The reaction product of palmitic acid and tripeptide-5.
+263|sh-Олигопептид-1|Рекомбинантный пептид, получаемый ферментацией в E. coli, соответствующий последовательности человеческого гена.|A recombinant peptide obtained by fermentation in E. coli, matching a sequence from a human gene.
+264|Карнозин|Дипептид из бета-аланина и гистидина.|Carnosine — a dipeptide of beta-alanine and histidine.
+265|Керамид NP|N-ацилированный сфинголипид из фитосфингозина и обычной жирной кислоты.|Ceramide NP — an N-acylated sphingolipid made of phytosphingosine and an ordinary fatty acid.
+266|Керамид AP|Сфинголипид из фитосфингозина и альфа-гидроксижирной кислоты (прежнее название Ceramide 6 II).|Ceramide AP — a sphingolipid made of phytosphingosine and an alpha-hydroxy fatty acid (formerly Ceramide 6 II).
+267|Керамид EOP|Сфинголипид из фитосфингозина и этерифицированной омега-гидроксижирной кислоты (прежнее название Ceramide 1).|Ceramide EOP — a sphingolipid made of phytosphingosine and an esterified omega-hydroxy fatty acid (formerly Ceramide 1).
+268|Фитосфингозин|Сфингоидный аминоспирт, основа структуры керамидов.|Phytosphingosine — a sphingoid amino alcohol that forms the structural base of ceramides.
+269|Мадекассосид|Тритерпеновый сапонин растения Centella asiatica.|Madecassoside — a triterpene saponin of the plant Centella asiatica.
+270|Азиатикозид|Тритерпеновый сапонин растения Centella asiatica.|Asiaticoside — a triterpene saponin of the plant Centella asiatica.
+271|Экстракт центеллы (готу кола)|Экстракт всего растения Centella asiatica.|An extract of the whole Centella asiatica plant (gotu kola).
+272|Бета-глюкан|Полисахарид из единиц глюкозы, связанных β(1-3), β(1-4) и β(1-6) связями.|Beta-glucan — a polysaccharide made of glucose units linked by β(1-3), β(1-4) and β(1-6) bonds.
+273|Овсяная мука|Тонкоизмельчённый порошок из зёрен овса (Avena sativa).|A finely ground powder of oat grain (Avena sativa).
+274|Оксид цинка|Неорганический оксид; в списке состава как краситель указывается как CI 77947.|Zinc oxide — an inorganic oxide; listed as the colorant CI 77947 on labels.
+275|ПКА цинка|Цинковая соль пирролидонкарбоновой кислоты.|Zinc PCA — the zinc salt of pyrrolidone carboxylic acid.
+276|Сера|Химический элемент — сера.|Sulfur — the chemical element.
+277|Эфирное масло чайного дерева|Эфирное масло, получаемое перегонкой листьев Melaleuca alternifolia.|Essential oil obtained by distilling the leaves of Melaleuca alternifolia.
+278|Гамамелисовая вода|Водный раствор летучих масел, получаемый перегонкой веток, коры и листьев гамамелиса (Hamamelis virginiana).|An aqueous solution of volatile oils obtained by distilling the twigs, bark and leaves of witch hazel (Hamamelis virginiana).
+279|Экстракт листьев зелёного чая|Экстракт листьев чая (Camellia sinensis).|An extract of tea leaves (Camellia sinensis).
+280|Экстракт цветков ромашки|Экстракт соцветий ромашки аптечной (Chamomilla recutita).|An extract of the flower heads of chamomile (Chamomilla recutita).
+281|Экстракт календулы|Экстракт цветков календулы (Calendula officinalis).|An extract of calendula flowers (Calendula officinalis).
+282|Экстракт корня куркумы|Экстракт корневища куркумы (Curcuma longa).|An extract of the rhizome of turmeric (Curcuma longa).
+283|Экстракт корня женьшеня|Экстракт корня женьшеня (Panax ginseng).|An extract of ginseng root (Panax ginseng).
+284|Экстракт листьев гинкго|Экстракт листьев Ginkgo biloba.|An extract of Ginkgo biloba leaves.
+285|Экстракт корня шлемника байкальского|Экстракт корня Scutellaria baicalensis.|An extract of the root of Scutellaria baicalensis.
+286|Экстракт корня горца японского|Экстракт корня горца японского (Polygonum cuspidatum).|An extract of the root of Japanese knotweed (Polygonum cuspidatum).
+287|Экстракт хауттюйнии|Экстракт травы Houttuynia cordata.|An extract of the herb Houttuynia cordata.
+288|Вода дамасской розы|Водный дистиллят цветков дамасской розы (Rosa damascena), полученный паровой перегонкой.|An aqueous distillate of damask rose flowers (Rosa damascena) obtained by steam distillation.
+289|Экстракт плодов огурца|Экстракт плодов огурца (Cucumis sativus).|An extract of cucumber fruit (Cucumis sativus).
+290|Фильтрат ферментации сахаромицетов|Фильтрат продукта ферментации дрожжами Saccharomyces.|A filtrate of the product of fermentation by Saccharomyces yeast.
+291|Фильтрат ферментации галактомицетов|Фильтрат продукта ферментации микроорганизмом Galactomyces.|A filtrate of the product of fermentation by the microorganism Galactomyces.
+292|Лизат ферментации бифидобактерий|Лизат продукта ферментации бифидобактериями.|A lysate of the product of fermentation by bifidobacteria.
+293|Продукт ферментации лактобацилл|Продукт ферментации бактериями Lactobacillus.|A product of fermentation by Lactobacillus bacteria.
+294|Фильтрат секрета улитки|Фильтрованный продукт секрета одного или нескольких видов улиток.|A filtered product of the secretion of one or more species of snail.
+295|Экстракт прополиса|Экстракт воска прополиса (пчелиного клея).|An extract of propolis wax (bee glue).
+296|Кофеин|Гетероциклическое органическое соединение (пуриновый алкалоид).|Caffeine — a heterocyclic organic compound (a purine alkaloid).
+297|Аденозин|Нуклеозид из аденина и рибозы.|Adenosine — a nucleoside made of adenine and ribose.
+298|Ацетилглюкозамин|Ацетилированная форма глюкозамина; структурная единица гиалуроновой кислоты.|Acetyl glucosamine — the acetylated form of glucosamine; a structural unit of hyaluronic acid.
+299|ДНК натрия|Натриевая соль дезоксирибонуклеиновой кислоты.|The sodium salt of deoxyribonucleic acid.
+300|Отдушка (парфюмерная композиция)|Этикеточный термин для вещества или смеси веществ, добавляемых, чтобы придать средству запах или скрыть запах.|A label term for a substance or mixture of substances added to give a product a scent or to mask an odour.
+301|Лимонен|Монотерпеновый углеводород, часто встречающийся в цитрусовых эфирных маслах.|Limonene — a monoterpene hydrocarbon common in citrus essential oils.
+302|Линалоол|Монотерпеновый спирт, встречающийся во многих цветочных и пряных эфирных маслах.|Linalool — a monoterpene alcohol found in many floral and spice essential oils.
+303|Цитронеллол|Монотерпеновый спирт, встречающийся в маслах розы и герани.|Citronellol — a monoterpene alcohol found in rose and geranium oils.
+304|Гераниол|Монотерпеновый спирт, встречающийся в маслах розы, пальмарозы и герани.|Geraniol — a monoterpene alcohol found in rose, palmarosa and geranium oils.
+305|Цитраль|Альдегид, встречающийся в маслах лемонграсса и лимона.|Citral — an aldehyde found in lemongrass and lemon oils.
+306|Эвгенол|Фенольное соединение, много содержащееся в гвоздичном масле.|Eugenol — a phenolic compound abundant in clove oil.
+307|Кумарин|Ароматический лактон, встречающийся во многих растениях (например, в бобах тонка).|Coumarin — a fragrant lactone found in many plants (for example, tonka beans).
+308|Бензилсалицилат|Эфир бензилового спирта и салициловой кислоты.|An ester of benzyl alcohol and salicylic acid.
+309|Гексилциннамаль|Синтетический ароматический альдегид (с запахом жасмина).|Hexyl cinnamal — a synthetic fragrance aldehyde (with a jasmine scent).
+310|Диоксид титана|Неорганический оксид; в списке состава как краситель указывается как CI 77891.|Titanium dioxide — an inorganic oxide; listed as the colorant CI 77891 on labels.
+311|Авобензон|Замещённое ароматическое соединение (УФА-фильтр).|Avobenzone — a substituted aromatic compound (a UVA filter).
+312|Октокрилен|Замещённый акрилат (УФ-фильтр).|Octocrylene — a substituted acrylate (a UV filter).
+313|Этилгексилметоксициннамат (октиноксат)|Эфир 2-этилгексилового спирта и метоксикоричной кислоты (УФБ-фильтр).|Ethylhexyl methoxycinnamate (octinoxate) — an ester of 2-ethylhexyl alcohol and methoxycinnamic acid (a UVB filter).
+314|Гомосалат|Замещённое фенольное соединение (УФБ-фильтр).|Homosalate — a substituted phenolic compound (a UVB filter).
+315|Этилгексилсалицилат (октисалат)|Эфир 2-этилгексилового спирта и салициловой кислоты (УФБ-фильтр).|Ethylhexyl salicylate (octisalate) — an ester of 2-ethylhexyl alcohol and salicylic acid (a UVB filter).
+316|Бензофенон-3 (оксибензон)|Производное бензофенона (УФ-фильтр).|Benzophenone-3 (oxybenzone) — a benzophenone derivative (a UV filter).
+317|Бемотризинол (Tinosorb S)|Гетероциклическое соединение (УФ-фильтр широкого спектра).|Bemotrizinol (Tinosorb S) — a heterocyclic compound (a broad-spectrum UV filter).
+318|Этилгексилтриазон|Гетероциклическое органическое соединение (УФБ-фильтр).|Ethylhexyl triazone — a heterocyclic organic compound (a UVB filter).
+319|Диэтиламино гидроксибензоил гексил бензоат (Uvinul A Plus)|Органическое соединение (УФА-фильтр).|Diethylamino hydroxybenzoyl hexyl benzoate (Uvinul A Plus) — an organic compound (a UVA filter).
+320|Бисоктризол (Tinosorb M)|Гетероциклическое соединение (УФ-фильтр широкого спектра).|Bisoctrizole (Tinosorb M) — a heterocyclic compound (a broad-spectrum UV filter).
+321|Экамсул (Mexoryl SX)|Органическое соединение (УФА-фильтр).|Ecamsule (Mexoryl SX) — an organic compound (a UVA filter).
+322|Энсулизол|Ароматическое органическое соединение (УФБ-фильтр).|Ensulizole — an aromatic organic compound (a UVB filter).
+323|Красный оксид железа (CI 77491)|Неорганический краситель; в основном состоит из оксида железа(III).|Red iron oxide (CI 77491) — an inorganic colorant; consists mainly of iron(III) oxide.
+324|Жёлтый оксид железа (CI 77492)|Неорганический краситель; в основном состоит из гидратированного оксида железа.|Yellow iron oxide (CI 77492) — an inorganic colorant; consists mainly of hydrated iron oxide.
+325|Чёрный оксид железа (CI 77499)|Неорганический краситель; в основном состоит из оксида железа(II,III).|Black iron oxide (CI 77499) — an inorganic colorant; consists mainly of iron(II,III) oxide.
+326|Ментол|Монотерпеновый спирт, получаемый из мятного масла или синтезируемый.|Menthol — a monoterpene alcohol obtained from peppermint oil or synthesised.
+327|Дигидроксиацетон (DHA)|Простой углевод алифатического кетонного строения.|Dihydroxyacetone (DHA) — a simple carbohydrate with an aliphatic ketone structure.
+328|Алюминия хлоргидрат|Соль гидроксихлорида алюминия.|Aluminium chlorohydrate — a salt of aluminium hydroxychloride.

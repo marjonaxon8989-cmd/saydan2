@@ -1,0 +1,70 @@
+/* SAYDAN animatsiyalari (prefers-reduced-motion hurmat qilinadi) */
+.page-in { animation: pgIn .45s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes pgIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.rv { opacity: 0; transform: translateY(18px); transition: opacity .55s ease, transform .55s cubic-bezier(.2,.7,.2,1); }
+.rv.in { opacity: 1; transform: none; }
+.card, .kpi, .btn { transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease, border-color .2s ease; }
+.card:hover, .kpi:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(20,60,40,.12); }
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: scale(.97); }
+.rv.in:hover { transform: translateY(-3px); }
+details.ing > summary { transition: background-color .2s ease; }
+details.ing[open] > .body { animation: openDown .35s ease both; }
+@keyframes openDown { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+.plain { background: linear-gradient(135deg, rgba(105,198,155,.16), rgba(235,203,152,.16)); border-left: 4px solid #3aa676; border-radius: 12px; padding: .8rem 1rem; margin: .4rem 0 .8rem; animation: openDown .4s ease both; }
+.plain p { margin: .3rem 0 0; font-size: 1.02rem; line-height: 1.55; }
+.inci { font-size: .85em; font-weight: 400; }
+details.orig { margin-top: .6rem; }
+/* Bildirishnoma qo'ng'iroqchasi */
+.bell.has-new svg, .bell.new svg { animation: ring 2.4s ease-in-out infinite; transform-origin: 50% 10%; }
+@keyframes ring { 0%,60%,100% { transform: rotate(0); } 5%,15%,25% { transform: rotate(14deg); } 10%,20%,30% { transform: rotate(-14deg); } }
+.toast { animation: pgIn .3s ease both; }
+/* Admin: ingredient oynasi o'ng tomondan chiqadigan panel */
+#ed:not(:empty) { position: fixed; inset: 0; z-index: 70; display: flex; justify-content: flex-end; background: rgba(10,30,20,.38); backdrop-filter: blur(2px); animation: fadeIn .22s ease both; }
+#ed:not(:empty) > .card { width: min(760px, 100%); height: 100%; max-height: 100vh; overflow-y: auto; margin: 0 !important; border-radius: 18px 0 0 18px; animation: drawerIn .32s cubic-bezier(.2,.8,.2,1) both; }
+#ed.closing { animation: fadeOut .22s ease both; }
+#ed.closing > .card { animation: drawerOut .22s ease both; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fadeOut { to { opacity: 0; } }
+@keyframes drawerIn { from { transform: translateX(60px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes drawerOut { to { transform: translateX(60px); opacity: 0; } }
+body.drawer-open { overflow: hidden; }
+@media (max-width: 700px) { #ed:not(:empty) > .card { border-radius: 0; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .rv { opacity: 1; transform: none; } }
+/* Natija hikoyasi (AI uslubida) */
+.story .bubble { animation: bubIn .5s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes bubIn { from { opacity: 0; transform: translateY(16px) scale(.98); } to { opacity: 1; transform: none; } }
+.explain-list .e { animation: eIn .45s ease both; border-left: 3px solid #69C69B; padding-left: .8rem; margin: .7rem 0; }
+@keyframes eIn { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+.story .pill.ok { animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 50% { box-shadow: 0 0 0 6px rgba(105,198,155,.18); } }
+.cursor::after { content: '▍'; margin-left: 2px; color: #3aa676; animation: blink .8s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.typing i { animation: dot 1s ease-in-out infinite; }
+.typing i:nth-child(2) { animation-delay: .15s; } .typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes dot { 0%,80%,100% { transform: translateY(0); opacity: .4; } 40% { transform: translateY(-4px); opacity: 1; } }
+.hero2, .splash-leaf { animation: floaty 6s ease-in-out infinite; }
+@keyframes floaty { 50% { transform: translateY(-6px); } }
+.ring circle:nth-child(2) { animation: ringDraw 1.2s ease-out both; }
+@keyframes ringDraw { from { stroke-dashoffset: 213.6; } }
+.btn.primary { background-size: 200% 100%; }
+.btn.primary:hover { filter: brightness(1.06); box-shadow: 0 8px 22px rgba(58,166,118,.35); }
+/* Til almashtirgich */
+.langsw { display: inline-flex; border: 1px solid rgba(58,166,118,.35); border-radius: 999px; overflow: hidden; background: rgba(255,255,255,.7); margin-right: .4rem; }
+.langsw button { border: 0; background: transparent; padding: .28rem .6rem; font-size: .78rem; font-weight: 600; letter-spacing: .04em; color: #2a4637; cursor: pointer; transition: background-color .2s ease, color .2s ease; }
+.langsw button:hover { background: rgba(105,198,155,.25); }
+.langsw button.on { background: #1f8a5b; color: #fff; }
+/* Telefonda gorizontal siljishni oldini olish */
+html, body { max-width: 100%; overflow-x: clip; }
+.splash { width: 100%; max-width: 100vw; overflow: hidden; }
+@media (max-width: 600px) {
+  .site-header .nav-actions { gap: .3rem; min-width: 0; flex-wrap: nowrap; }
+  .langsw { margin-right: 0; flex: 0 0 auto; }
+  .langsw button { padding: .22rem .42rem; font-size: .7rem; }
+  .site-header .nav-actions .btn { padding: .35rem .6rem; font-size: .8rem; }
+  .site-header .brand { font-size: 1.15rem; }
+}
+@media (max-width: 600px) {
+  .site-header .container, .site-header .nav, .site-header > div { flex-wrap: wrap; row-gap: .4rem; }
+  .site-header .nav-actions { margin-left: auto; max-width: 100%; }
+}
