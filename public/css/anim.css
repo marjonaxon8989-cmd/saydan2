@@ -68,3 +68,20 @@ html, body { max-width: 100%; overflow-x: clip; }
   .site-header .container, .site-header .nav, .site-header > div { flex-wrap: wrap; row-gap: .4rem; }
   .site-header .nav-actions { margin-left: auto; max-width: 100%; }
 }
+/* ---- Ochilish animatsiyasi (splash.js) ---- */
+.splash { display: grid; place-items: center; animation: spFail .01s 12s forwards; }
+@keyframes spFail { to { opacity: 0; visibility: hidden; pointer-events: none; } }
+.sp-stage { position: relative; width: min(94vw, 560px); height: 300px; }
+.sp-c { position: absolute; inset: 0; display: grid; place-items: center; }
+.sp-drop { width: 22px; height: 32px; background: linear-gradient(180deg, #9be3c0, #3aa676); border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%; opacity: 0; box-shadow: 0 0 22px rgba(105,198,155,.6); }
+.sp-ring { width: 70px; height: 70px; border-radius: 50%; border: 2px solid rgba(105,198,155,.8); opacity: 0; }
+.sp-leaf { width: 120px; height: 120px; opacity: 0; filter: drop-shadow(0 0 22px rgba(105,198,155,.45)); }
+.sp-leaf svg { width: 100%; height: 100%; } .sp-leaf path { stroke-dasharray: 140; }
+.sp-word { display: flex; font-family: var(--serif); font-size: clamp(2.8rem, 12vw, 5.6rem); letter-spacing: .2em; padding-left: .2em; color: var(--gold); }
+.sp-l { display: inline-block; opacity: 0; text-shadow: 0 0 28px rgba(235,203,152,.35), 0 3px 0 rgba(0,0,0,.25); will-change: transform; }
+.sp-icons { display: flex; flex-direction: row; gap: clamp(14px, 5vw, 30px); align-items: center; justify-content: center; pointer-events: none; }
+.sp-ic { width: clamp(52px, 14vw, 78px); height: clamp(52px, 14vw, 78px); opacity: 0; filter: drop-shadow(0 0 16px rgba(105,198,155,.4)); } .sp-ic svg { width: 100%; height: 100%; }
+.sp-bubbles { pointer-events: none; } .sp-b { position: absolute; bottom: 38%; width: var(--s); height: var(--s); border-radius: 50%; background: radial-gradient(circle at 30% 30%, #d8f7e6, #69C69B); opacity: 0; }
+.sp-line { position: absolute; left: 50%; bottom: 62px; height: 2px; width: 0; transform: translateX(-50%); background: linear-gradient(90deg, transparent, #EBCB98, #69C69B, transparent); }
+.sp-sub { position: absolute; left: 0; right: 0; bottom: 24px; text-align: center; color: var(--sage); letter-spacing: .18em; text-transform: uppercase; font-size: .78rem; opacity: 0; }
+.sp-skip { position: absolute; bottom: 22px; left: 0; right: 0; text-align: center; color: var(--sage); font-size: .74rem; letter-spacing: .08em; opacity: 0; cursor: pointer; }

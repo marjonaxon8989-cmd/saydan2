@@ -1,3 +1,4 @@
+import { playSplash } from './splash.js';
 import { initLang, getLang, chooseLang, LANGS } from './i18n.js';
 import { $, $$, html, state, api, refreshMe, loadConfig, parseHash, navigate, toast, errMsg, logoSvg, icon } from './core.js';
 import { t } from './i18n.js';
@@ -146,15 +147,8 @@ function renderFooter() {
     <div><b class="serif gold">Huquqiy</b><a href="#/privacy">${t('footer.privacy')}</a><a href="#/terms">${t('footer.terms')}</a></div></div>`;
 }
 
-function splashDone(t0) {
-  const el = document.getElementById('splash'); if (!el) return;
-  const hide = () => { el.classList.add('hide'); setTimeout(() => el.remove(), 700); };
-  el.addEventListener('click', hide, { once: true });
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  setTimeout(hide, Math.max(0, (reduce ? 600 : 3000) - (performance.now() - t0)));   // aynan ~3 soniya
-}
 async function boot() {
-  const t0 = performance.now();
+  const sp = playSplash();
   await initLang();
   try { await Promise.all([refreshMe(), loadConfig()]); } catch (e) { console.error(e); }
   renderFooter();
@@ -169,7 +163,15 @@ async function boot() {
   document.addEventListener('click', (e) => { const a = e.target.closest('a[href^="#/"]'); if (a && a.getAttribute('href') === location.hash) { e.preventDefault(); document.body.classList.remove('side-open', 'drawer-open'); render(); } });
   window.__rerender = render;
   document.getElementById('sideBack')?.addEventListener('click', () => document.body.classList.remove('side-open'));
-  try { await render(); } finally { splashDone(t0); }
+  try { await render(); } finally { await sp.done; sp.hide(); }
 }
+// Uzoq vaqtdan keyin qaytilganda yoki orqaga (bfcache) kelganda animatsiya yana o'ynaydi
+let hiddenAt = 0;
+const replay = () => { const sp2 = playSplash(); sp2.done.then(() => sp2.hide()); };
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) hiddenAt = Date.now();
+  else if (hiddenAt && Date.now() - hiddenAt > 60000) { hiddenAt = 0; replay(); }
+});
+window.addEventListener('pageshow', (e) => { if (e.persisted) replay(); });
 boot();
 export { render };

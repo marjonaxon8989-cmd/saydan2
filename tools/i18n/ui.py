@@ -210,3 +210,4 @@ U += [
 ("Mahsulot qidirish","Поиск продукта","Search products"),("kiring","войдите","log in"),
 ("Shaxsiy teri profili va tarix","Личный профиль кожи и история","Personal skin profile and history"),
 ]
+U += [("O'tkazib yuborish","Пропустить","Skip")]
