@@ -1,0 +1,110 @@
+110|Стерет-21|Этоксилированное производное стеарилового спирта (21 моль EO).|An ethoxylated derivative of stearyl alcohol (21 moles of EO).
+111|Полисорбат 20|Этоксилированное производное сорбитанмонолаурата.|An ethoxylated derivative of sorbitan monolaurate.
+112|Полисорбат 60|Этоксилированное производное сорбитанмоностеарата.|An ethoxylated derivative of sorbitan monostearate.
+113|Полисорбат 80|Этоксилированное производное сорбитанмоноолеата.|An ethoxylated derivative of sorbitan monooleate.
+114|Сорбитан стеарат|Эфир сорбитана и стеариновой кислоты.|An ester of sorbitan and stearic acid.
+115|Сорбитан олеат|Эфир сорбитана и олеиновой кислоты.|An ester of sorbitan and oleic acid.
+116|Сорбитан оливат|Моноэфир сорбитана с жирными кислотами оливкового масла.|A monoester of sorbitan with olive oil fatty acids.
+117|Цетеарил оливат|Эфир цетеарилового спирта и жирных кислот оливкового масла.|An ester of cetearyl alcohol and olive oil fatty acids.
+118|Цетеарил глюкозид|Гликозиды жирных спиртов C16-18 с глюкозой.|Glycosides of C16-18 fatty alcohols with glucose.
+119|Коко-глюкозид|Продукт конденсации жирного спирта кокосового масла с глюкозой.|A condensation product of coconut fatty alcohol with glucose.
+120|Лаурил глюкозид|Продукт конденсации лаурилового спирта и глюкозы.|A condensation product of lauryl alcohol and glucose.
+121|Децил глюкозид|Продукт конденсации децилового спирта и глюкозы.|A condensation product of decyl alcohol and glucose.
+122|Арахидил глюкозид|Эфир 1-эйкозанола (арахидилового спирта) и глюкозы.|An ester of 1-eicosanol (arachidyl alcohol) and glucose.
+123|Цетилфосфат калия|Калиевая соль фосфата цетилового спирта.|The potassium salt of cetyl alcohol phosphate.
+124|Полиглицерил-3 метилглюкозо дистеарат|Эфир метилглюкозида, полиглицерина и стеариновой кислоты (в среднем 3 моля глицерина).|An ester of methyl glucoside, polyglycerin and stearic acid (on average 3 moles of glycerin).
+125|Полиглицерил-2 дигидроксистеарат|Эфир полимера 12-гидроксистеариновой кислоты с диглицерином.|An ester of a polymer of 12-hydroxystearic acid with diglycerin.
+126|Глицерилолеат|Моноэфир глицерина и олеиновой кислоты.|A monoester of glycerin and oleic acid.
+127|Лецитин|Сложная смесь диглицеридов жирных кислот, связанных с холиновым эфиром фосфорной кислоты (фосфолипиды).|A complex mixture of fatty acid diglycerides linked to the choline ester of phosphoric acid (phospholipids).
+128|Гидрогенизированный лецитин|Гидрогенизированная, более стабильная форма лецитина.|The hydrogenated, more stable form of lecithin.
+129|Сахарозы стеарат|Эфир сахарозы (сахара) и стеариновой кислоты.|An ester of sucrose (sugar) and stearic acid.
+130|Метилглюкозы сескви стеарат|Эфир метилглюкозида со стеариновой кислотой (в соотношении 2:3).|An ester of methyl glucoside with stearic acid (in a 2:3 ratio).
+131|ПЭГ-40 гидрогенизированное касторовое масло|Этоксилированное производное гидрогенизированного касторового масла в среднем с 40 молями этиленоксида.|An ethoxylated derivative of hydrogenated castor oil with an average of 40 moles of ethylene oxide.
+132|Стеароилглутамат натрия|Натриевая соль стеариновой и глутаминовой кислот (аминокислотный ПАВ).|The sodium salt of stearic and glutamic acids (an amino-acid surfactant).
+133|Глицерилкаприлат|Моноэфир глицерина и каприловой кислоты.|A monoester of glycerin and caprylic acid.
+134|Лаурилсульфат натрия (SLS)|Натриевая соль лаурилсульфата; анионное моющее вещество.|Sodium lauryl sulfate (SLS) — the sodium salt of lauryl sulfate; an anionic cleansing agent.
+135|Лауретсульфат натрия (SLES)|Натриевая соль сульфата этоксилированного лаурилового спирта.|Sodium laureth sulfate (SLES) — the sodium salt of the sulfate of ethoxylated lauryl alcohol.
+136|Лаурилсульфат аммония|Аммониевая соль лаурилсульфата.|The ammonium salt of lauryl sulfate.
+137|Кокосульфат натрия|Натриевая соль сульфатного эфира кокосового спирта.|The sodium salt of the sulfate ester of coconut alcohol.
+138|C14-16 олефинсульфонат натрия|Натриевые соли C14-16 алкан/алкенсульфоновых кислот.|Sodium salts of C14-16 alkane/alkene sulfonic acids.
+139|Кокамидопропилбетаин|Амфотерный (цвиттер-ионный) ПАВ из жирных кислот кокосового масла.|An amphoteric (zwitterionic) surfactant made from coconut oil fatty acids.
+140|Кокобетаин|Кокоалкилдиметилбетаины (амфотерный ПАВ).|Cocoalkyl dimethyl betaines (an amphoteric surfactant).
+141|Кокоамфоацетат натрия|Амфотерный ПАВ на основе жирной кислоты кокосового масла (производное глицина).|An amphoteric surfactant based on coconut fatty acid (a glycine derivative).
+142|Кокоамфодиацетат динатрия|Амфотерный ПАВ на основе жирной кислоты кокосового масла.|An amphoteric surfactant based on coconut fatty acid.
+143|Лауретсульфосукцинат динатрия|Динатриевая соль этоксилированного лаурилового спирта и сульфоянтарной кислоты.|The disodium salt of ethoxylated lauryl alcohol and sulfosuccinic acid.
+144|Лауроилсаркозинат натрия|Натриевая соль лауриновой кислоты и саркозина (производное аминокислоты).|The sodium salt of lauric acid and sarcosine (an amino acid derivative).
+145|Кокоилизетионат натрия|Натриевая соль 2-сульфоэтиловых эфиров жирных кислот кокосового масла.|The sodium salt of 2-sulfoethyl esters of coconut oil fatty acids.
+146|Лауроилметилизетионат натрия|Натриевая соль эфира лауриновой кислоты с метилизетионатом.|The sodium salt of an ester of lauric acid with methyl isethionate.
+147|Метилкокоилтаурат натрия|Натриевая соль амида жирной кислоты кокосового масла с N-метилтаурином.|The sodium salt of the amide of coconut fatty acid with N-methyltaurine.
+148|Кокоилглутамат натрия|Натриевая соль жирной кислоты кокосового масла и глутаминовой кислоты (аминокислотный ПАВ).|The sodium salt of coconut fatty acid and glutamic acid (an amino-acid surfactant).
+149|Кокоилглицинат натрия|Натриевая соль жирной кислоты кокосового масла и глицина (аминокислотный ПАВ).|The sodium salt of coconut fatty acid and glycine (an amino-acid surfactant).
+150|Кокамид MEA|Смесь этаноламидов жирных кислот кокосового масла.|A mixture of ethanolamides of coconut oil fatty acids.
+151|Лауриламин оксид|Оксид третичного амина (лаурилдиметиламин оксид).|An oxide of a tertiary amine (lauryl dimethylamine oxide).
+152|ПЭГ-7 глицерилкокоат|Эфир этоксилированного глицерина и жирных кислот кокосового масла.|An ester of ethoxylated glycerin and coconut oil fatty acids.
+153|Бегентримония хлорид|Четвертичная аммониевая соль (катионное вещество).|A quaternary ammonium salt (a cationic substance).
+154|Цетримония хлорид|Четвертичная аммониевая соль (катионное вещество).|A quaternary ammonium salt (a cationic substance).
+155|Стеарамидопропилдиметиламин|Амин на основе амида стеариновой кислоты (используется в кондиционерах для волос).|An amine based on stearic acid amide (used in hair conditioners).
+156|Поликвартениум-7|Полимерная четвертичная аммониевая соль акриламида и диметилдиаллиламмония хлорида.|A polymeric quaternary ammonium salt of acrylamide and dimethyldiallylammonium chloride.
+157|Поликвартениум-10|Катионный полимер на основе целлюлозы (гидроксиэтилцеллюлоза с четвертичным аммонием).|A cellulose-based cationic polymer (hydroxyethylcellulose with quaternary ammonium).
+158|Гуар гидроксипропилтримония хлорид|Катионное (четвертичный аммоний) производное гуаровой камеди.|A cationic (quaternary ammonium) derivative of guar gum.
+159|Гидролизованный кератин|Частично гидролизованный кератин (белок волос, шерсти, рогов).|Partially hydrolysed keratin (the protein of hair, wool and horn).
+160|Гидролизованный белок пшеницы|Аминокислоты, пептиды и белки, получаемые гидролизом зародышей пшеницы кислотой, щёлочью или ферментом.|Amino acids, peptides and proteins obtained by hydrolysing wheat germ with acid, alkali or enzyme.
+161|Гидролизованный коллаген|Аминокислоты и пептиды, получаемые гидролизом коллагена.|Amino acids and peptides obtained by hydrolysing collagen.
+162|Ксантановая камедь|Полисахарид, получаемый бактериальной ферментацией (Xanthomonas campestris).|A polysaccharide obtained by bacterial fermentation (Xanthomonas campestris).
+163|Карбомер|Сшитый (кросс-связанный) полимер акриловой кислоты.|A cross-linked polymer of acrylic acid.
+164|Акрилаты/C10-30 алкилакрилат кросс-полимер|Сшитый сополимер акриловой кислоты и длинноцепочечных алкилакрилатов.|A cross-linked copolymer of acrylic acid and long-chain alkyl acrylates.
+165|Полиакрилат натрия|Натриевая соль полимера акриловой кислоты.|The sodium salt of a polymer of acrylic acid.
+166|Аммония акрилоилдиметилтаурат/VP сополимер|Сополимер мономеров аммония акрилоилдиметилтаурата и винилпирролидона.|A copolymer of the monomers ammonium acryloyldimethyltaurate and vinylpyrrolidone.
+167|Гидроксиэтилакрилат/натрия акрилоилдиметилтаурат сополимер|Сополимер мономеров гидроксиэтилакрилата и акрилоилдиметилтаурата.|A copolymer of the monomers hydroxyethyl acrylate and acryloyldimethyl taurate.
+168|Гидроксиэтилцеллюлоза|2-гидроксиэтиловый эфир целлюлозы.|The 2-hydroxyethyl ether of cellulose.
+169|Целлюлозная камедь (натрийкарбоксиметилцеллюлоза)|Натриевая соль карбоксиметилового эфира целлюлозы.|The sodium salt of the carboxymethyl ether of cellulose.
+170|Склероциевая камедь|Полисахарид, получаемый из гриба Sclerotium rolfsii.|A polysaccharide obtained from the fungus Sclerotium rolfsii.
+171|Гуаровая камедь|Камедь, получаемая измельчением эндосперма семян гуара (Cyamopsis tetragonoloba).|A gum obtained by grinding the endosperm of guar seeds (Cyamopsis tetragonoloba).
+172|Геллановая камедь|Полисахарид, получаемый бактериальной ферментацией.|A polysaccharide obtained by bacterial fermentation.
+173|Альгин (альгинат натрия)|Соль альгиновой кислоты, получаемая из бурых водорослей.|A salt of alginic acid obtained from brown algae.
+174|Диоксид кремния|Диоксид кремния (кремнезём).|Silicon dioxide (silica).
+175|Каолин (белая глина)|Природный минерал каолин (CI 77004).|The natural mineral kaolin (CI 77004).
+176|Бентонит|Коллоидная глина; в основном состоит из монтмориллонита (CI 77004).|A colloidal clay; consists mainly of montmorillonite (CI 77004).
+177|Магния алюминия силикат|Силикат магния и алюминия, получаемый из природной минеральной глины.|Magnesium and aluminium silicate obtained from natural mineral clay.
+178|Хлорид натрия (поваренная соль)|Хлорид натрия — поваренная соль.|Sodium chloride — table salt.
+179|Тальк|Порошок природного гидратированного силиката магния; иногда содержит небольшое количество силиката алюминия.|A powder of natural hydrated magnesium silicate; sometimes contains a small amount of aluminium silicate.
+180|Слюда (мика)|Силикатные минералы разного химического состава, но со сходными физическими свойствами; расслаиваются на тонкие пластинки.|Silicate minerals of differing chemical composition but similar physical properties; split into thin layers.
+181|Кукурузный крахмал|Высокополимерный углевод, получаемый из зёрен кукурузы.|A high-polymer carbohydrate obtained from corn kernels.
+182|Алюминия крахмал октенилсукцинат|Алюминиевая соль крахмала, модифицированного октенилсукцинатом.|The aluminium salt of starch modified with octenylsuccinate.
+183|Нейлон-12|Синтетический полиамидный полимер (в виде порошка).|A synthetic polyamide polymer (in powder form).
+184|Полиметилметакрилат|Полимер метилметакрилата (синтетические микросферы).|A polymer of methyl methacrylate (synthetic microspheres).
+185|Феноксиэтанол|Ароматический эфир-спирт.|An aromatic ether-alcohol.
+186|Этилгексилглицерин|2-этилгексиловый эфир глицерина.|The 2-ethylhexyl ether of glycerin.
+187|Бензиловый спирт|Ароматический спирт.|An aromatic alcohol.
+188|Дегидроацетовая кислота|Органическая кислота циклического кетонного строения.|An organic acid with a cyclic ketone structure.
+189|Бензоат натрия|Натриевая соль бензойной кислоты.|The sodium salt of benzoic acid.
+190|Сорбат калия|Калиевая соль сорбиновой кислоты.|The potassium salt of sorbic acid.
+191|Метилпарабен|Эфир метилового спирта и п-гидроксибензойной кислоты.|An ester of methyl alcohol and p-hydroxybenzoic acid.
+192|Пропилпарабен|Эфир н-пропилового спирта и п-гидроксибензойной кислоты.|An ester of n-propyl alcohol and p-hydroxybenzoic acid.
+193|Хлорфенезин|Органическое соединение строения хлорфенилового эфира.|An organic compound with a chlorophenyl ether structure.
+194|Метилизотиазолинон (MI)|Гетероциклическое органическое соединение (изотиазолинон).|A heterocyclic organic compound (isothiazolinone).
+195|Метилхлоризотиазолинон (MCI)|Хлорированное гетероциклическое органическое соединение (изотиазолинон).|A chlorinated heterocyclic organic compound (isothiazolinone).
+196|DMDM гидантоин|Производное гидантоина; консервант, выделяющий формальдегид.|A hydantoin derivative; a formaldehyde-releasing preservative.
+197|Левулинат натрия|Натриевая соль левулиновой кислоты.|The sodium salt of levulinic acid.
+198|Анисат натрия|Натриевая соль п-анисовой кислоты.|The sodium salt of p-anisic acid.
+199|Гидроксиацетофенон|Производное ацетофенона с гидроксильной группой.|A derivative of acetophenone with a hydroxyl group.
+200|Каприлгидроксамовая кислота|Гидроксамовая кислота, получаемая из каприловой кислоты.|A hydroxamic acid obtained from caprylic acid.
+201|Токоферол (витамин E)|Состоит из альфа-, бета-, гамма- и/или дельта-токоферолов (витамин E).|Consists of alpha-, beta-, gamma- and/or delta-tocopherols (vitamin E).
+202|Токоферилацетат|Эфир токоферола и уксусной кислоты (стабильная форма витамина E).|An ester of tocopherol and acetic acid (a stable form of vitamin E).
+203|BHT (бутилгидрокситолуол)|Замещённый толуол — синтетический фенольный антиоксидант.|A substituted toluene — a synthetic phenolic antioxidant.
+204|Аскорбилпальмитат|Эфир аскорбиновой и пальмитиновой кислот (жирорастворимое производное витамина C).|An ester of ascorbic and palmitic acids (a fat-soluble derivative of vitamin C).
+205|Экстракт листьев розмарина|Экстракт листьев розмарина (Rosmarinus officinalis).|An extract of rosemary leaves (Rosmarinus officinalis).
+206|Феруловая кислота|Гидроксикоричная кислота, встречающаяся в клеточных стенках растений.|A hydroxycinnamic acid found in plant cell walls.
+207|Ресвератрол|Полифенол стильбенового строения, встречающийся в кожуре винограда и других растениях.|A polyphenol of stilbene structure found in grape skins and other plants.
+208|Убихинон (коэнзим Q10)|Коэнзим Q10 — органическое соединение, участвующее в энергетическом обмене клетки.|Ubiquinone (coenzyme Q10) — an organic compound involved in the energy metabolism of the cell.
+209|Тиоктовая кислота (альфа-липоевая кислота)|Серосодержащая жирная кислота; в организме — кофактор ферментов.|Thioctic acid (alpha-lipoic acid) — a sulfur-containing fatty acid; in the body, a cofactor of enzymes.
+210|Глутатион|Трипептид из трёх аминокислот (глутамат, цистеин, глицин); главный антиоксидант клетки.|Glutathione — a tripeptide of three amino acids (glutamate, cysteine, glycine); the cell's main antioxidant.
+211|Астаксантин|Красный каротиноидный пигмент, встречающийся в водорослях и морских организмах.|A red carotenoid pigment found in algae and marine organisms.
+212|ЭДТА динатрия|Динатриевая соль этилендиаминтетрауксусной кислоты.|The disodium salt of ethylenediaminetetraacetic acid.
+213|Тетранатрия глутамат диацетат|Хелатирующий агент на основе глутаминовой кислоты (биоразлагаемый).|A chelating agent based on glutamic acid (biodegradable).
+214|Фитат натрия|Натриевая соль фитиновой кислоты (мио-инозитолгексафосфат).|The sodium salt of phytic acid (myo-inositol hexaphosphate).
+215|Лимонная кислота|Органическая кислота; встречается в цитрусовых.|An organic acid found naturally in citrus fruit.
+216|Цитрат натрия|Натриевая соль лимонной кислоты.|The sodium salt of citric acid.
+217|Гидроксид натрия (каустическая сода)|Сильная щёлочь.|A strong alkali.
+218|Триэтаноламин (TEA)|Органический амин со щелочными свойствами.|An organic amine with alkaline properties.
+219|Аргинин|Аминокислота.|An amino acid.
